@@ -1,7 +1,7 @@
 {
   "iconName": "Bot",
   "schemaVersion": 1,
-  "version": "1.0.0",
+  "version": "1.0.5",
   "repository": "openai.api",
   "providerType": "api",
   "id": "api_openai",
@@ -24,7 +24,9 @@
   "imageGeneration": {
     "operation": "openai-images",
     "models": [
-      "gpt-image-2"
+      "gpt-image-2",
+      "gpt-image-2.6-sunburst",
+      "gpt-image-2.6-flare"
     ],
     "sizes": [
       "1024x1024",
